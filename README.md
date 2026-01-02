@@ -1,35 +1,5 @@
-👋 Hello, I'm Durjoy Sarkar Dhrubo <br>
-Welcome to my GitHub profile! I'm a passionate researcher and problem solver specializing in 2D semiconductor materials and molecular dynamics simulations. With over a year of experience in creating complex structures, I have mastered various software packages and tools essential for advanced research and simulations. <br>
+As a passionate undergraduate researcher and problem solver, I specialise in 1D/2D materials, polymer nanocomposites, high-entropy alloys, and battery materials, using the MD simulaton with over two years of experience. I am exceptionally proficient at using various kinds of molecular and crystal-building software to create crystalline and amorphous molecular systems, such as LUNAR, VESTA, OVITO, ATOMSK, VMD plugin Topotools, Avogadro, ChemDraw, and Chemcraft. I am also an expert in post-processing analysis using tools Python and Phana (phonon analyser tools from MD), and I am well-versed in the DFT simulators Quantum Espresso and ORCA, as well as the MD simulator LAMMPS. Additionally, I have experience with BURAI, Materials Studio, Advanced Nanolabo & Virtual NanoLab (VNL).
 
-🛠️ Research, Technical Skills, Tools & Software Expertise<br>
-Molecular Dynamics Simulations: GROMACS, LAMMPS <br>
-DFT: Quantum Espresso ,VASP  <br> 
-Structure Visualization and Analysis: VESTA, Ovito, ATOMSK, VMD, Avogadro, Vega ZZ<br>
-Post-Processing Analysis: Python, Phana, C++<br>
-Graphical User Interfaces: BURAI, Advanced Nanolabo, Materials Studio, Virtual NanoLab (VNL)<br>
-Programming: C++, MATLAB, HTML, Python<br>
-Computer-Aided Design: SolidWorks, AutoCAD<br>
-Documentation: LaTeX<br>
+My academic contributions include publishing 1 International journal paper and replicating at least 32 high-impact journals using MD and DFT. I have been a passionate problem solver since childhood, having participated in and won prestigious prizes in national and international math competitions such as NUMO, BDMO, IGO, and APMO.
 
-🏆 Academic Contributions<br>
-Replicated at least 32 high-impact Q1 journals on 2D & 1D nanosemiconductor materials<br>
-Currently working on a journal article about 2D nanosemiconductor materials<br>
-Participated and won prestigious prizes in math competitions including NUMO, BDMO, IGO, and APMO<br>
-Engaged in solving unsolved math research problems in number theory for an international math research project<br>
-
-🎓 Certifications<br>
-Udemy Certified in relevant courses<br>
-
-🔍 Research Interests<br>
-2D Semiconductor Materials<br>
-Underground Hydrogen Storage (UHS) <br>
-Molecular Dynamics(MD)<br>
-Density Function Theory(DFT) <br>
-Deep Learning
-
-💡 Problem Solving<br>
-Since childhood, I've been a passionate problem solver, actively participating in and winning numerous math competitions at both national and international levels. I thrive on tackling complex challenges and finding innovative solutions in the fields of electronics and materials science.<br>
-
-🌐 Let's Connect!<br>
-If my skills align with your project requirements or if you're interested in collaborative opportunities, please feel free to reach out. I am eager to contribute and collaborate!<br>
-
+If your research project requirements or collaborative opportunities align with my research skills, please don't hesitate to reach out. I am eager to contribute and collaborate!
